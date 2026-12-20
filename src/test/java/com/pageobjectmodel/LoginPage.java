@@ -39,7 +39,7 @@ private static WebElement login;
     public static void getTitle() throws IOException , InterruptedIOException {
 
             validation(title, ExcelUtility.getCellValue("DATA","ID","TITLE"));
-
+System.out.println("cucumberpage");
     }
 
 }
